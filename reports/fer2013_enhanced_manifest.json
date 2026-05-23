@@ -1,0 +1,32 @@
+{
+  "source": {
+    "name": "abhilash88/fer2013-enhanced",
+    "homepage": "https://huggingface.co/datasets/abhilash88/fer2013-enhanced",
+    "license": "MIT, based on FER2013",
+    "files": {
+      "train": "https://huggingface.co/datasets/abhilash88/fer2013-enhanced/resolve/main/train.csv",
+      "validation": "https://huggingface.co/datasets/abhilash88/fer2013-enhanced/resolve/main/validation.csv"
+    }
+  },
+  "output_dir": "datasets\\FER_2013",
+  "train_counts": {
+    "angry": 300,
+    "disgust": 300,
+    "fear": 300,
+    "happy": 300,
+    "sad": 300,
+    "surprise": 300,
+    "neutral": 300
+  },
+  "val_counts": {
+    "angry": 80,
+    "disgust": 80,
+    "fear": 80,
+    "happy": 80,
+    "sad": 80,
+    "surprise": 80,
+    "neutral": 80
+  },
+  "created_at": "2026-05-12 21:28:20",
+  "note": "FER2013 labels are basic facial expressions, not online-learning mental states."
+}

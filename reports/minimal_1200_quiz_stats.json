@@ -1,0 +1,35 @@
+{
+  "name": "quiz",
+  "count": 300,
+  "label_counts": {
+    "focused": 75,
+    "distracted": 75,
+    "confused": 75,
+    "cheating": 75
+  },
+  "removed_count": 0,
+  "removed_examples": [],
+  "standardization": {
+    "correct_rate": {
+      "mean": 0.66791,
+      "std": 0.222537
+    },
+    "avg_response_time": {
+      "mean": 22.401277,
+      "std": 18.062794
+    },
+    "idle_seconds": {
+      "mean": 41.478859,
+      "std": 34.108133
+    },
+    "attempt_count": {
+      "mean": 2.45,
+      "std": 1.068098
+    },
+    "consecutive_wrong": {
+      "mean": 0.906667,
+      "std": 1.005629
+    }
+  },
+  "extra": {}
+}

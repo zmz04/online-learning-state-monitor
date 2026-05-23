@@ -1,0 +1,12 @@
+flask
+numpy==1.26.4
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+pillow
+sounddevice==0.5.5
+pandas
+scikit-learn
+joblib
+scipy
+librosa
+soundfile

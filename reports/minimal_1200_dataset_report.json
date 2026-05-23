@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-05-14 08:59:09",
+  "target": ">=300 valid samples per modality, >=1200 total modality samples",
+  "expression": {
+    "count": 300,
+    "status": "ready",
+    "manifest": "datasets\\Minimal_1200\\expression\\expression_manifest.csv",
+    "removed": 37,
+    "stats": "reports\\minimal_1200_expression_stats.json"
+  },
+  "pose": {
+    "count": 300,
+    "status": "ready",
+    "manifest": "datasets\\Minimal_1200\\pose\\pose_mpii_features.csv",
+    "removed": 8,
+    "stats": "reports\\minimal_1200_pose_stats.json"
+  },
+  "voice": {
+    "count": 300,
+    "status": "ready",
+    "manifest": "datasets\\Minimal_1200\\voice\\voice_features.csv",
+    "removed": 0,
+    "stats": "reports\\minimal_1200_voice_stats.json"
+  },
+  "quiz": {
+    "count": 300,
+    "status": "ready",
+    "manifest": "datasets\\Minimal_1200\\quiz\\kdd_behavior_subset.csv",
+    "removed": 0,
+    "stats": "reports\\minimal_1200_quiz_stats.json"
+  },
+  "fusion_features": {
+    "count": 1573,
+    "status": "ready",
+    "manifest": "datasets\\Minimal_1200\\fusion\\learning_state_features.csv",
+    "removed": 227,
+    "stats": "reports\\minimal_1200_fusion_stats.json"
+  },
+  "notes": [
+    "This is a practical subset workflow, not full-dataset reproduction.",
+    "All modalities run basic cleaning before manifest writing: unreadable/duplicate/blank images, invalid pose geometry, invalid audio features and invalid behavior ranges are removed.",
+    "Data augmentation is applied inside the weak-label subset: expression flip/noise, pose jitter/flip, voice noise/time-shift/gain, and fusion feature noise.",
+    "Numeric manifests include z-score standardization columns so training scripts can either use original interpretable features or standardized features.",
+    "MPII uses official annotations; full image tarball is not required for this minimum experiment.",
+    "TED-LIUM3 and KDD Cup 2010 can replace the generated/proxy subset after manual download or authorization."
+  ],
+  "total_modality_samples": 1200
+}

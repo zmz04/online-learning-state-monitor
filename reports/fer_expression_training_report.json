@@ -1,0 +1,125 @@
+{
+  "dataset": "datasets\\FER_2013",
+  "output": "models\\fer_expression_model.pt",
+  "model": "mobilenet_v3_small",
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "train_samples": 2100,
+  "val_samples": 560,
+  "best_val_accuracy": 0.45714,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.75925,
+      "train_accuracy": 0.30571,
+      "val_loss": 1.88551,
+      "val_accuracy": 0.33929,
+      "seconds": 21.69
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.39574,
+      "train_accuracy": 0.47714,
+      "val_loss": 1.63262,
+      "val_accuracy": 0.42321,
+      "seconds": 20.82
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.16786,
+      "train_accuracy": 0.56667,
+      "val_loss": 1.58519,
+      "val_accuracy": 0.45714,
+      "seconds": 20.62
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.99867,
+      "train_accuracy": 0.64714,
+      "val_loss": 1.57911,
+      "val_accuracy": 0.45357,
+      "seconds": 21.08
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.90442,
+      "train_accuracy": 0.67905,
+      "val_loss": 1.58064,
+      "val_accuracy": 0.45357,
+      "seconds": 22.69
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      22,
+      8,
+      4,
+      24,
+      19,
+      2
+    ],
+    [
+      0,
+      65,
+      0,
+      3,
+      6,
+      6,
+      0
+    ],
+    [
+      3,
+      17,
+      13,
+      4,
+      15,
+      21,
+      7
+    ],
+    [
+      0,
+      6,
+      0,
+      47,
+      20,
+      5,
+      2
+    ],
+    [
+      0,
+      5,
+      2,
+      7,
+      52,
+      14,
+      0
+    ],
+    [
+      4,
+      17,
+      4,
+      6,
+      18,
+      31,
+      0
+    ],
+    [
+      2,
+      5,
+      12,
+      2,
+      11,
+      3,
+      45
+    ]
+  ],
+  "note": ""
+}

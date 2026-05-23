@@ -1,0 +1,49 @@
+{
+  "best_val_accuracy": 0.95965,
+  "history": [
+    {
+      "epoch": 1,
+      "val_accuracy": 0.89914
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 0.95389
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 0.95677
+    },
+    {
+      "epoch": 4,
+      "val_accuracy": 0.95389
+    },
+    {
+      "epoch": 5,
+      "val_accuracy": 0.95677
+    },
+    {
+      "epoch": 6,
+      "val_accuracy": 0.95101
+    },
+    {
+      "epoch": 7,
+      "val_accuracy": 0.95965
+    },
+    {
+      "epoch": 8,
+      "val_accuracy": 0.95389
+    },
+    {
+      "epoch": 9,
+      "val_accuracy": 0.94236
+    },
+    {
+      "epoch": 10,
+      "val_accuracy": 0.95677
+    },
+    {
+      "epoch": 11,
+      "val_accuracy": 0.95389
+    }
+  ]
+}

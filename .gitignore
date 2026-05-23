@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local Python/runtime environments
+.tools/
+.venv/
+venv/
+env/
+
+# Local cache and generated packages
+.cache/
+downloads/
+release/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Runtime outputs
+camera_probe_index*.jpg
+*.log
+*.tmp
+*.mp4
+*.avi
+
+# Keep the lightweight weak-label demo dataset, ignore downloaded/raw datasets.
+datasets/*
+!datasets/Minimal_1200/
+!datasets/Minimal_1200/**
+!datasets/annotation_guide.md
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

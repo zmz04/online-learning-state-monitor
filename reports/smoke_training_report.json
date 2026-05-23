@@ -1,0 +1,215 @@
+{
+  "dataset": "datasets\\_smoke_image_classifier",
+  "output": "models\\smoke_image_classifier.pt",
+  "model": "tiny_cnn",
+  "class_names": [
+    "anxious",
+    "cheating",
+    "confused",
+    "distracted",
+    "focused"
+  ],
+  "train_samples": 160,
+  "val_samples": 50,
+  "best_val_accuracy": 1.0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.56475,
+      "train_accuracy": 0.24375,
+      "val_loss": 1.20655,
+      "val_accuracy": 0.4,
+      "seconds": 1.28
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.89157,
+      "train_accuracy": 0.60625,
+      "val_loss": 0.39146,
+      "val_accuracy": 0.78,
+      "seconds": 1.26
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.24963,
+      "train_accuracy": 0.91875,
+      "val_loss": 0.03826,
+      "val_accuracy": 0.98,
+      "seconds": 1.27
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05534,
+      "train_accuracy": 0.9875,
+      "val_loss": 0.00627,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0814,
+      "train_accuracy": 0.98125,
+      "val_loss": 0.28481,
+      "val_accuracy": 0.9,
+      "seconds": 1.26
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.09904,
+      "train_accuracy": 0.96875,
+      "val_loss": 0.30584,
+      "val_accuracy": 0.96,
+      "seconds": 1.33
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.09116,
+      "train_accuracy": 0.9875,
+      "val_loss": 0.00112,
+      "val_accuracy": 1.0,
+      "seconds": 1.26
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.03668,
+      "train_accuracy": 0.9875,
+      "val_loss": 0.0004,
+      "val_accuracy": 1.0,
+      "seconds": 1.26
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.00263,
+      "train_accuracy": 1.0,
+      "val_loss": 0.00119,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.02884,
+      "train_accuracy": 0.99375,
+      "val_loss": 5e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.24
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.00502,
+      "train_accuracy": 1.0,
+      "val_loss": 7e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.27
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.00079,
+      "train_accuracy": 1.0,
+      "val_loss": 7e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.00024,
+      "train_accuracy": 1.0,
+      "val_loss": 7e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.00074,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.00051,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.28
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.00014,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.24
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.00014,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.25
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.00011,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.24
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.00023,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.24
+    },
+    {
+      "epoch": 20,
+      "train_loss": 8e-05,
+      "train_accuracy": 1.0,
+      "val_loss": 6e-05,
+      "val_accuracy": 1.0,
+      "seconds": 1.24
+    }
+  ],
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "note": "Smoke-test metrics only verify the pipeline and are not real model quality."
+}

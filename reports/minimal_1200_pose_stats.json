@@ -1,0 +1,75 @@
+{
+  "name": "pose",
+  "count": 300,
+  "label_counts": {
+    "focused": 100,
+    "distracted": 100,
+    "cheating": 100
+  },
+  "removed_count": 8,
+  "removed_examples": [
+    {
+      "sample_id": "pose_0055",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0277",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0310",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0339",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0349",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0698",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0812",
+      "reason": "shoulder_width_below_8"
+    },
+    {
+      "sample_id": "pose_0814",
+      "reason": "shoulder_width_below_8"
+    }
+  ],
+  "standardization": {
+    "visible_points": {
+      "mean": 15.146667,
+      "std": 1.441697
+    },
+    "shoulder_width": {
+      "mean": 95.444864,
+      "std": 66.032149
+    },
+    "torso_len": {
+      "mean": 144.403534,
+      "std": 81.834257
+    },
+    "torso_tilt": {
+      "mean": 0.323473,
+      "std": 0.297602
+    },
+    "head_drop": {
+      "mean": 0.016551,
+      "std": 0.097744
+    },
+    "hand_near_head": {
+      "mean": 0.333333,
+      "std": 0.471405
+    }
+  },
+  "extra": {
+    "augmentations": {
+      "none": 300
+    }
+  }
+}

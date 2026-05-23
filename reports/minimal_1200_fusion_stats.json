@@ -1,0 +1,230 @@
+{
+  "name": "fusion",
+  "count": 1573,
+  "label_counts": {
+    "confused": 307,
+    "anxious": 328,
+    "cheating": 321,
+    "focused": 307,
+    "distracted": 310
+  },
+  "removed_count": 227,
+  "removed_examples": [
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_above_1"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "no_face_frames_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "no_face_frames_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "quiz_avg_response_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "no_face_frames_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_above_1"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_above_1"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    },
+    {
+      "sample_id": "",
+      "reason": "hand_near_face_below_0"
+    }
+  ],
+  "standardization": {
+    "visual_focus": {
+      "mean": 54.733575,
+      "std": 20.332254
+    },
+    "visual_confidence": {
+      "mean": 62.205354,
+      "std": 13.84827
+    },
+    "face_score": {
+      "mean": 62.223226,
+      "std": 19.639982
+    },
+    "head_score": {
+      "mean": 57.095694,
+      "std": 21.522514
+    },
+    "pose_score": {
+      "mean": 63.936397,
+      "std": 19.569756
+    },
+    "motion_score": {
+      "mean": 54.915849,
+      "std": 20.800528
+    },
+    "eye_aspect": {
+      "mean": 0.255714,
+      "std": 0.058925
+    },
+    "yaw": {
+      "mean": 0.173902,
+      "std": 0.129485
+    },
+    "pitch_proxy": {
+      "mean": 0.085789,
+      "std": 0.131417
+    },
+    "mouth_open": {
+      "mean": 0.048544,
+      "std": 0.03
+    },
+    "brow_gap": {
+      "mean": 0.064055,
+      "std": 0.020946
+    },
+    "hand_near_face": {
+      "mean": 0.225331,
+      "std": 0.41701
+    },
+    "no_face_frames": {
+      "mean": 1.731224,
+      "std": 3.269575
+    },
+    "expr_angry": {
+      "mean": 11.565349,
+      "std": 13.845782
+    },
+    "expr_disgust": {
+      "mean": 7.913401,
+      "std": 2.088319
+    },
+    "expr_fear": {
+      "mean": 12.008324,
+      "std": 14.528534
+    },
+    "expr_happy": {
+      "mean": 7.913448,
+      "std": 2.088193
+    },
+    "expr_neutral": {
+      "mean": 31.418132,
+      "std": 22.347169
+    },
+    "expr_sad": {
+      "mean": 16.298364,
+      "std": 18.991811
+    },
+    "expr_surprise": {
+      "mean": 12.874916,
+      "std": 14.950906
+    },
+    "expression_confidence": {
+      "mean": 52.517205,
+      "std": 12.529087
+    },
+    "voice_score": {
+      "mean": 60.58853,
+      "std": 18.58638
+    },
+    "voice_risk": {
+      "mean": 44.642773,
+      "std": 26.39955
+    },
+    "voice_energy": {
+      "mean": 26.634302,
+      "std": 19.077577
+    },
+    "voice_active_ratio": {
+      "mean": 0.313187,
+      "std": 0.261928
+    },
+    "voice_variation": {
+      "mean": 21.985704,
+      "std": 14.87976
+    },
+    "quiz_score": {
+      "mean": 47.623747,
+      "std": 25.090513
+    },
+    "quiz_risk": {
+      "mean": 53.717318,
+      "std": 29.044786
+    },
+    "quiz_accuracy": {
+      "mean": 0.603104,
+      "std": 0.252956
+    },
+    "quiz_avg_response": {
+      "mean": 22.288246,
+      "std": 14.217643
+    },
+    "quiz_idle_seconds": {
+      "mean": 35.384965,
+      "std": 29.984098
+    },
+    "quiz_count": {
+      "mean": 18.782557,
+      "std": 8.906465
+    }
+  },
+  "extra": {
+    "augmentations": {
+      "weak_distribution": 1476,
+      "feature_noise": 97
+    }
+  }
+}

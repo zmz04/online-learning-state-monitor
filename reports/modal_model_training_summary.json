@@ -1,0 +1,18 @@
+{
+  "dataset": "datasets\\Minimal_1200\\fusion\\learning_state_features.csv",
+  "dataset_mode": "minimal_1200_subset",
+  "samples": 1573,
+  "samples_per_class": {
+    "anxious": 328,
+    "cheating": 321,
+    "distracted": 310,
+    "confused": 307,
+    "focused": 307
+  },
+  "pose_action_svm_accuracy": 0.81556,
+  "quiz_behavior_svm_accuracy": 0.79251,
+  "fusion_state_model_accuracy": 1.0,
+  "voice_lstm_accuracy": 0.95965,
+  "created_at": "2026-05-14 09:00:01",
+  "warning": "These are weak-label baseline metrics generated from engineered distributions, not proof of real-world accuracy."
+}

@@ -1,0 +1,78 @@
+{
+  "created_at": "2026-05-13 21:52:43",
+  "expression_model": "models/expression_cnn_lstm.pt",
+  "expression_training": "FER-2013 label sequences over CNN probability features",
+  "expression_cnn_lstm_accuracy": 1.0,
+  "expression_history": [
+    {
+      "epoch": 1,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 4,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 5,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 6,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 7,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 8,
+      "val_accuracy": 1.0
+    }
+  ],
+  "pose_model": "models/pose_action_cnn.pt",
+  "pose_training": "MediaPipe normalized landmark prototypes plus augmentation",
+  "pose_cnn_accuracy": 0.97186,
+  "pose_history": [
+    {
+      "epoch": 1,
+      "val_accuracy": 0.66017
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 0.94805
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 0.9329
+    },
+    {
+      "epoch": 4,
+      "val_accuracy": 0.94156
+    },
+    {
+      "epoch": 5,
+      "val_accuracy": 0.95022
+    },
+    {
+      "epoch": 6,
+      "val_accuracy": 0.96753
+    },
+    {
+      "epoch": 7,
+      "val_accuracy": 0.97186
+    },
+    {
+      "epoch": 8,
+      "val_accuracy": 0.95887
+    }
+  ],
+  "warning": "These adapters align the engineering pipeline with CNN-LSTM and MediaPipe+CNN requirements; real-world metrics still need annotated online-learning videos."
+}

@@ -1,0 +1,242 @@
+{
+  "datasetRoot": "E:\\线上学习情感与意图监测场景\\datasets",
+  "createdAt": "2026-05-14 08:59:57",
+  "cacheDir": ".cache\\dataset_adapters",
+  "batchSize": 256,
+  "totalTargetSamples": 2400,
+  "totalAdaptedSamples": 1501,
+  "allReady": false,
+  "items": [
+    {
+      "name": "FER-2013",
+      "path": "datasets\\FER_2013",
+      "modality": "表情",
+      "expected": "CSV 或按类别分文件夹的表情图片",
+      "fileCount": 2660,
+      "rowCount": 0,
+      "extensionCounts": {
+        ".jpg": 0,
+        ".jpeg": 0,
+        ".png": 2660,
+        ".csv": 0
+      },
+      "csvLikeFilesScanned": [],
+      "targetSamples": 300,
+      "adaptedSamples": 300,
+      "ready": true,
+      "status": "ready",
+      "cache": "hit",
+      "batchSize": 256
+    },
+    {
+      "name": "MPII Human Pose",
+      "path": "datasets\\MPII_Human_Pose",
+      "modality": "肢体动作",
+      "expected": "姿态标注 mat/json/csv 或图片",
+      "fileCount": 1,
+      "rowCount": 0,
+      "extensionCounts": {
+        ".mat": 1,
+        ".json": 0,
+        ".csv": 0,
+        ".jpg": 0,
+        ".jpeg": 0,
+        ".png": 0
+      },
+      "csvLikeFilesScanned": [],
+      "targetSamples": 300,
+      "adaptedSamples": 1,
+      "ready": false,
+      "status": "missing_or_insufficient",
+      "cache": "hit",
+      "batchSize": 256
+    },
+    {
+      "name": "TED-LIUM 3",
+      "path": "datasets\\TED_LIUM_3",
+      "modality": "语音",
+      "expected": "音频与转写文本",
+      "fileCount": 0,
+      "rowCount": 0,
+      "extensionCounts": {
+        ".wav": 0,
+        ".flac": 0,
+        ".sph": 0,
+        ".stm": 0,
+        ".txt": 0,
+        ".csv": 0
+      },
+      "csvLikeFilesScanned": [],
+      "targetSamples": 300,
+      "adaptedSamples": 0,
+      "ready": false,
+      "status": "missing_or_insufficient",
+      "cache": "hit",
+      "batchSize": 256
+    },
+    {
+      "name": "KDD Cup 2010",
+      "path": "datasets\\KDD_Cup_2010",
+      "modality": "答题行为",
+      "expected": "教育行为日志 CSV/TXT",
+      "fileCount": 0,
+      "rowCount": 0,
+      "extensionCounts": {
+        ".csv": 0,
+        ".txt": 0,
+        ".tsv": 0
+      },
+      "csvLikeFilesScanned": [],
+      "targetSamples": 300,
+      "adaptedSamples": 0,
+      "ready": false,
+      "status": "missing_or_insufficient",
+      "cache": "hit",
+      "batchSize": 256
+    },
+    {
+      "name": "Minimal_1200",
+      "path": "datasets\\Minimal_1200",
+      "modality": "四模态弱标注子集",
+      "expected": "expression/pose/voice/quiz/fusion manifests",
+      "fileCount": 905,
+      "rowCount": 2773,
+      "extensionCounts": {
+        ".csv": 5,
+        ".png": 600,
+        ".wav": 300
+      },
+      "csvLikeFilesScanned": [
+        {
+          "path": "datasets\\Minimal_1200\\expression\\expression_manifest.csv",
+          "rows": 300,
+          "columns": [
+            "sample_id",
+            "path",
+            "label",
+            "source",
+            "augmentation",
+            "image_width",
+            "image_height",
+            "pixel_mean",
+            "pixel_std",
+            "clean_status",
+            "preprocess"
+          ],
+          "readable": true
+        },
+        {
+          "path": "datasets\\Minimal_1200\\fusion\\learning_state_features.csv",
+          "rows": 1573,
+          "columns": [
+            "state",
+            "visual_focus",
+            "visual_confidence",
+            "face_score",
+            "head_score",
+            "pose_score",
+            "motion_score",
+            "eye_aspect",
+            "yaw",
+            "pitch_proxy",
+            "mouth_open",
+            "brow_gap",
+            "hand_near_face",
+            "no_face_frames",
+            "expr_angry",
+            "expr_disgust",
+            "expr_fear",
+            "expr_happy",
+            "expr_neutral",
+            "expr_sad"
+          ],
+          "readable": true
+        },
+        {
+          "path": "datasets\\Minimal_1200\\pose\\pose_mpii_features.csv",
+          "rows": 300,
+          "columns": [
+            "sample_id",
+            "image_name",
+            "source",
+            "visible_points",
+            "shoulder_width",
+            "torso_len",
+            "torso_tilt",
+            "head_drop",
+            "hand_near_head",
+            "label",
+            "preprocess",
+            "augmentation",
+            "clean_status",
+            "visible_points_z",
+            "shoulder_width_z",
+            "torso_len_z",
+            "torso_tilt_z",
+            "head_drop_z",
+            "hand_near_head_z"
+          ],
+          "readable": true
+        },
+        {
+          "path": "datasets\\Minimal_1200\\quiz\\kdd_behavior_subset.csv",
+          "rows": 300,
+          "columns": [
+            "sample_id",
+            "student_id",
+            "problem_id",
+            "correct_rate",
+            "avg_response_time",
+            "idle_seconds",
+            "attempt_count",
+            "consecutive_wrong",
+            "label",
+            "source",
+            "augmentation",
+            "clean_status",
+            "preprocess",
+            "correct_rate_z",
+            "avg_response_time_z",
+            "idle_seconds_z",
+            "attempt_count_z",
+            "consecutive_wrong_z"
+          ],
+          "readable": true
+        },
+        {
+          "path": "datasets\\Minimal_1200\\voice\\voice_features.csv",
+          "rows": 300,
+          "columns": [
+            "sample_id",
+            "path",
+            "label",
+            "source",
+            "augmentation",
+            "sample_rate",
+            "clean_status",
+            "preprocess",
+            "duration",
+            "rms_mean",
+            "rms_std",
+            "zcr_mean",
+            "mfcc_0_mean",
+            "mfcc_1_mean",
+            "mfcc_2_mean",
+            "mfcc_3_mean",
+            "mfcc_4_mean",
+            "mfcc_5_mean",
+            "mfcc_6_mean",
+            "mfcc_7_mean"
+          ],
+          "readable": true
+        }
+      ],
+      "targetSamples": 1200,
+      "adaptedSamples": 1200,
+      "ready": true,
+      "status": "ready",
+      "cache": "hit",
+      "batchSize": 256
+    }
+  ]
+}

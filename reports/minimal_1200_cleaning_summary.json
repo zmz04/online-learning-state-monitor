@@ -1,0 +1,27 @@
+{
+  "expression": {
+    "count": 300,
+    "removed": 37,
+    "stats": "reports\\minimal_1200_expression_stats.json"
+  },
+  "pose": {
+    "count": 300,
+    "removed": 8,
+    "stats": "reports\\minimal_1200_pose_stats.json"
+  },
+  "voice": {
+    "count": 300,
+    "removed": 0,
+    "stats": "reports\\minimal_1200_voice_stats.json"
+  },
+  "quiz": {
+    "count": 300,
+    "removed": 0,
+    "stats": "reports\\minimal_1200_quiz_stats.json"
+  },
+  "fusion_features": {
+    "count": 1573,
+    "removed": 227,
+    "stats": "reports\\minimal_1200_fusion_stats.json"
+  }
+}

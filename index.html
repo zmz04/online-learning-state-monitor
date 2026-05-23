@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>线上学习情感与意图监测真实版</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">AI</div>
+          <div>
+            <h1>真实摄像头监测</h1>
+            <p>OpenCV + MediaPipe</p>
+          </div>
+        </div>
+
+        <section class="panel compact">
+          <div class="section-title">
+            <span>检测状态</span>
+            <span id="camera-state" class="status-pill muted">未启动</span>
+          </div>
+          <div class="overview-grid">
+            <div>
+              <strong id="focus-score-mini">0</strong>
+              <span>专注度</span>
+            </div>
+            <div>
+              <strong id="confidence-mini">0</strong>
+              <span>置信度</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <span>摄像头</span>
+            <span>Python 本机采集</span>
+          </div>
+          <label class="field">
+            摄像头编号
+            <input id="camera-index" type="number" min="0" max="5" value="0" />
+          </label>
+          <div class="button-stack">
+            <button id="start-camera" class="primary-button" type="button">启动真实检测</button>
+            <button id="stop-camera" class="secondary-button" type="button">停止检测</button>
+          </div>
+          <p class="hint">当前使用 Python 直接读取本机摄像头，延迟更低，线条更稳定。推荐摄像头编号为 0，备用编号为 1。</p>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <span>识别类别</span>
+            <span>规则融合</span>
+          </div>
+          <div id="intent-bars" class="intent-bars"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <span>语音采集</span>
+            <span>麦克风</span>
+          </div>
+          <div class="button-stack two">
+            <button id="start-audio" class="secondary-button" type="button">启动语音</button>
+            <button id="stop-audio" class="secondary-button" type="button">停止语音</button>
+          </div>
+          <p id="audio-note" class="hint">用于辅助判断焦虑、交谈、沉默等状态。</p>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <span>答题行为</span>
+            <span>平台接口模拟</span>
+          </div>
+          <div class="button-stack two">
+            <button id="quiz-correct" class="secondary-button" type="button">答对</button>
+            <button id="quiz-wrong" class="secondary-button" type="button">答错</button>
+            <button id="quiz-simulate" class="secondary-button" type="button">模拟一题</button>
+            <button id="quiz-reset" class="secondary-button" type="button">重置</button>
+          </div>
+          <p class="hint">可接入真实学习平台的答题速度、正确率、停顿时间。</p>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Realtime Learning State Monitor</p>
+            <h2>线上学习情感与意图监测系统</h2>
+          </div>
+          <div class="topbar-actions">
+            <button id="export-report" class="secondary-button" type="button">导出当前报告</button>
+          </div>
+        </header>
+
+        <section class="hero-status">
+          <div class="status-main">
+            <span id="status-label" class="status-badge muted">等待检测</span>
+            <h3 id="status-summary">点击启动真实检测，Python 将直接读取本机摄像头。</h3>
+            <p id="status-detail">检测结果来自真实视频帧中的人脸关键点、头部朝向、身体姿态、手部位置和头部运动轨迹。</p>
+          </div>
+          <div class="score-ring">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring-bg" cx="60" cy="60" r="48"></circle>
+              <circle id="ring-progress" class="ring-progress" cx="60" cy="60" r="48"></circle>
+            </svg>
+            <div>
+              <strong id="focus-score">0</strong>
+              <span>综合专注度</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel video-panel">
+            <div class="section-title">
+              <span>标注检测画面</span>
+              <span id="sample-time">--:--:--</span>
+            </div>
+            <div class="camera-frame">
+              <img id="video-feed" src="/video_feed" alt="后端标注后的视频流" />
+              <div id="camera-message" class="camera-message">点击“启动真实检测”后显示标注画面</div>
+            </div>
+          </article>
+
+          <article class="panel evidence-panel">
+            <div class="section-title">
+              <span>当前判断依据</span>
+              <span id="level-text">等待</span>
+            </div>
+            <ul id="evidence-list" class="evidence-list"></ul>
+          </article>
+
+          <article class="panel abnormal-panel">
+            <div class="section-title">
+              <span>疑似异常复核</span>
+              <strong id="abnormal-status" class="status-pill muted">暂无</strong>
+            </div>
+            <p id="abnormal-note" class="abnormal-note">低头看手机、与他人交谈等线索会在这里提示教师复核。</p>
+            <ul id="abnormal-list" class="evidence-list"></ul>
+          </article>
+
+          <article class="panel monitor-panel">
+            <div class="section-title">
+              <span>视觉信号</span>
+              <span>真实关键点</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>人脸状态</span>
+                  <strong id="face-value">等待</strong>
+                </div>
+                <div class="meter"><span id="face-meter"></span></div>
+                <p id="face-note">等待摄像头启动。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>头部朝向</span>
+                  <strong id="head-value">等待</strong>
+                </div>
+                <div class="meter"><span id="head-meter"></span></div>
+                <p id="head-note">等待头部关键点。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>身体姿态</span>
+                  <strong id="pose-value">等待</strong>
+                </div>
+                <div class="meter"><span id="pose-meter"></span></div>
+                <p id="pose-note">等待身体姿态关键点。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>肢体CNN</span>
+                  <strong id="pose-cnn-value">等待</strong>
+                </div>
+                <div class="meter"><span id="pose-cnn-meter"></span></div>
+                <p id="pose-cnn-note">等待 MediaPipe 关键点。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>运动稳定</span>
+                  <strong id="motion-value">等待</strong>
+                </div>
+                <div class="meter"><span id="motion-meter"></span></div>
+                <p id="motion-note">等待运动轨迹。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>表情模型</span>
+                  <strong id="expression-value">等待</strong>
+                </div>
+                <div class="meter"><span id="expression-meter"></span></div>
+                <p id="expression-note">等待 PyTorch 表情模型。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel behavior-panel">
+            <div class="section-title">
+              <span>语音与答题行为</span>
+              <span>辅助模态</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>语音状态</span>
+                  <strong id="voice-value">等待</strong>
+                </div>
+                <div class="meter"><span id="voice-meter"></span></div>
+                <p id="voice-note">等待麦克风启动。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>答题行为</span>
+                  <strong id="quiz-value">等待</strong>
+                </div>
+                <div class="meter"><span id="quiz-meter"></span></div>
+                <p id="quiz-note">等待学习平台事件。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>融合权重</span>
+                  <strong id="fusion-value">视觉优先</strong>
+                </div>
+                <div class="meter"><span id="fusion-meter"></span></div>
+                <p id="fusion-note">视觉、语音、答题行为共同参与融合。</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-head">
+                  <span>数据适配</span>
+                  <strong id="dataset-value">4 类</strong>
+                </div>
+                <div class="meter"><span id="dataset-meter"></span></div>
+                <p id="dataset-note">FER-2013 / MPII / TED-LIUM / KDD Cup 2010 作为训练扩展入口。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel chart-panel">
+            <div class="section-title">
+              <span>状态趋势</span>
+              <span>实时采样</span>
+            </div>
+            <canvas id="trend-chart" width="900" height="280"></canvas>
+          </article>
+
+          <article class="panel alert-panel">
+            <div class="section-title">
+              <span>教师端提醒</span>
+              <button id="clear-alerts" class="icon-button" type="button" title="只清空页面显示">×</button>
+            </div>
+            <div id="alert-feed" class="alert-feed"></div>
+          </article>
+
+          <article class="panel raw-panel">
+            <div class="section-title">
+              <span>底层特征</span>
+              <span>调试观察</span>
+            </div>
+            <pre id="raw-json">{}</pre>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

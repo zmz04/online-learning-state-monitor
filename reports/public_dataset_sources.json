@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-05-13 20:35:44",
+  "sources": {
+    "FER_2013": {
+      "status": "auto_downloaded_by_existing_script",
+      "homepage": "https://huggingface.co/datasets/abhilash88/fer2013-enhanced",
+      "local_dir": "datasets/FER_2013",
+      "note": "Used for facial expression classification."
+    },
+    "MPII_Human_Pose": {
+      "status": "annotation_auto_download_available",
+      "homepage": "http://human-pose.mpi-inf.mpg.de/",
+      "annotation_url": "https://datasets.d2.mpi-inf.mpg.de/andriluka14cvpr/mpii_human_pose_v1_u12_2.zip",
+      "image_url": "https://datasets.d2.mpi-inf.mpg.de/andriluka14cvpr/mpii_human_pose_v1.tar.gz",
+      "local_dir": "datasets/MPII_Human_Pose",
+      "note": "The image tarball is very large. This script downloads annotations only by default.",
+      "annotation_local_zip": {
+        "path": "downloads\\mpii_human_pose_v1_u12_2.zip",
+        "downloaded": false,
+        "size": 12340483
+      },
+      "annotation_extract_dir": "datasets\\MPII_Human_Pose\\annotations"
+    },
+    "TED_LIUM_3": {
+      "status": "manual_large_download",
+      "homepage": "https://www.openslr.org/51/",
+      "download_url": "https://www.openslr.org/resources/51/TEDLIUM_release-3.tgz",
+      "local_dir": "datasets/TED_LIUM_3",
+      "note": "Large speech corpus. Download manually or with a dedicated long-running job."
+    },
+    "KDD_Cup_2010": {
+      "status": "manual_account_required",
+      "homepage": "https://pslcdatashop.web.cmu.edu/KDDCup/downloads.jsp",
+      "local_dir": "datasets/KDD_Cup_2010",
+      "note": "Official educational behavior data usually requires DataShop login/terms."
+    }
+  },
+  "local_counts": {
+    "FER_2013": 2660,
+    "MPII_Human_Pose": 3,
+    "TED_LIUM_3": 0,
+    "KDD_Cup_2010": 0
+  },
+  "important_note": "This manifest tracks data availability. Large/manual datasets are not silently downloaded."
+}

@@ -1,0 +1,90 @@
+{
+  "name": "voice",
+  "count": 300,
+  "label_counts": {
+    "quiet": 75,
+    "talking": 75,
+    "sigh": 75,
+    "anxious": 75
+  },
+  "removed_count": 0,
+  "removed_examples": [],
+  "standardization": {
+    "duration": {
+      "mean": 1.4,
+      "std": 1.0
+    },
+    "rms_mean": {
+      "mean": 0.034202,
+      "std": 0.019267
+    },
+    "rms_std": {
+      "mean": 0.011711,
+      "std": 0.01148
+    },
+    "zcr_mean": {
+      "mean": 0.346452,
+      "std": 0.152581
+    },
+    "mfcc_0_mean": {
+      "mean": -225.889535,
+      "std": 102.055318
+    },
+    "mfcc_1_mean": {
+      "mean": 4.588145,
+      "std": 9.243609
+    },
+    "mfcc_2_mean": {
+      "mean": 6.159911,
+      "std": 6.820705
+    },
+    "mfcc_3_mean": {
+      "mean": 4.16512,
+      "std": 4.417386
+    },
+    "mfcc_4_mean": {
+      "mean": 2.137707,
+      "std": 2.633953
+    },
+    "mfcc_5_mean": {
+      "mean": 0.656699,
+      "std": 1.67849
+    },
+    "mfcc_6_mean": {
+      "mean": 0.105292,
+      "std": 2.088326
+    },
+    "mfcc_7_mean": {
+      "mean": 0.068766,
+      "std": 3.465629
+    },
+    "mfcc_8_mean": {
+      "mean": 0.203363,
+      "std": 4.585228
+    },
+    "mfcc_9_mean": {
+      "mean": -0.058398,
+      "std": 4.933353
+    },
+    "mfcc_10_mean": {
+      "mean": -0.711229,
+      "std": 4.564456
+    },
+    "mfcc_11_mean": {
+      "mean": -1.775903,
+      "std": 4.398414
+    },
+    "mfcc_12_mean": {
+      "mean": -2.946561,
+      "std": 4.948289
+    }
+  },
+  "extra": {
+    "augmentations": {
+      "none": 75,
+      "noise": 75,
+      "time_shift": 75,
+      "gain": 75
+    }
+  }
+}

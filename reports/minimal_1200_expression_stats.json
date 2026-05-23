@@ -1,0 +1,106 @@
+{
+  "name": "expression",
+  "count": 300,
+  "label_counts": {
+    "surprise": 43,
+    "neutral": 43,
+    "disgust": 42,
+    "angry": 43,
+    "fear": 43,
+    "sad": 43,
+    "happy": 43
+  },
+  "removed_count": 37,
+  "removed_examples": [
+    {
+      "sample_id": "disgust_0032.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0061.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0094.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0121.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0126.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0135.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0172.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0181.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0191.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0196.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0207.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0209.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0214.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0220.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0222.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0225.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0229.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0238.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0240.png",
+      "reason": "duplicate_image_hash"
+    },
+    {
+      "sample_id": "disgust_0244.png",
+      "reason": "duplicate_image_hash"
+    }
+  ],
+  "standardization": {
+    "pixel_range": "0-255 saved as PNG; PyTorch transform normalizes at training time"
+  },
+  "extra": {
+    "augmentations": {
+      "none": 100,
+      "horizontal_flip": 100,
+      "gaussian_noise": 100
+    }
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "created_at": "2026-05-14 09:03:16",
+  "checked_path": "datasets\\Minimal_1200\\quiz\\kdd_behavior_subset.csv",
+  "valid_labels": [
+    "anxious",
+    "cheating",
+    "confused",
+    "distracted",
+    "focused"
+  ],
+  "summary": {
+    "files": 1,
+    "rows": 300,
+    "issues": 0,
+    "warnings": 77,
+    "label_counts": {
+      "focused": 75,
+      "distracted": 75,
+      "confused": 75,
+      "cheating": 75
+    },
+    "issue_types": {},
+    "warning_types": {
+      "missing_recommended_columns": 1,
+      "cheating_without_observable_note": 75,
+      "single_annotator_only": 1
+    }
+  },
+  "files": [
+    {
+      "path": "datasets\\Minimal_1200\\quiz\\kdd_behavior_subset.csv",
+      "rows": 300,
+      "columns": [
+        "sample_id",
+        "student_id",
+        "problem_id",
+        "correct_rate",
+        "avg_response_time",
+        "idle_seconds",
+        "attempt_count",
+        "consecutive_wrong",
+        "label",
+        "source",
+        "augmentation",
+        "clean_status",
+        "preprocess",
+        "correct_rate_z",
+        "avg_response_time_z",
+        "idle_seconds_z",
+        "attempt_count_z",
+        "consecutive_wrong_z"
+      ],
+      "label_counts": {
+        "focused": 75,
+        "distracted": 75,
+        "confused": 75,
+        "cheating": 75
+      },
+      "quality_counts": {
+        "empty": 300
+      },
+      "annotator_counts": {},
+      "issues": [],
+      "warnings": [
+        {
+          "level": "warning",
+          "type": "missing_recommended_columns",
+          "columns": [
+            "annotator",
+            "file_path",
+            "note",
+            "quality"
+          ]
+        },
+        {
+          "level": "warning",
+          "line": 5,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 9,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 13,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 17,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 21,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 25,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 29,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 33,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 37,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 41,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 45,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 49,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 53,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 57,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 61,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 65,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 69,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 73,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 77,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 81,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 85,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 89,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 93,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 97,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 101,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 105,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 109,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 113,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 117,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 121,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 125,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 129,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 133,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 137,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 141,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 145,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 149,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 153,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 157,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 161,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 165,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 169,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 173,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 177,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 181,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 185,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 189,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 193,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 197,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 201,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 205,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 209,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 213,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 217,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 221,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 225,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 229,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 233,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 237,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 241,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 245,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 249,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 253,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 257,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 261,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 265,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 269,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 273,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 277,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 281,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 285,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 289,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 293,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 297,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "line": 301,
+          "type": "cheating_without_observable_note",
+          "message": "cheating/疑似异常样本建议写明低头看手机、交谈、离屏等可观察原因。"
+        },
+        {
+          "level": "warning",
+          "type": "single_annotator_only",
+          "message": "建议至少两名标注者独立标注，并对冲突样本复核。"
+        }
+      ]
+    }
+  ]
+}
